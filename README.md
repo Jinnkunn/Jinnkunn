@@ -20,20 +20,12 @@
 
 - Fully funded post-bachelor Ph.D. student in Computer Science at Dalhousie University, supervised by [Dr. Vlado Keselj](https://web.cs.dal.ca/~vlado/) and co-supervised by [Dr. Evangelos Milios](https://web.cs.dal.ca/~eem/).
 - Research: `Explainable AI`, `AI for Science`, `Visualization`, `LLM Reasoning`, `Agent Memory`, `Fairness`.
-- Current roles include seasonal Instructor at Dalhousie University, Intern at [Donut Browser](https://donutbrowser.ai/), co-founder of [Exorcat Technologies Ltd.](https://exorcat.com/), and founder of [Jinnkunn Consulting Inc](https://jinnkunn.com/).
 
 ## Current Focus
 
 - Measuring reasoning drift and context-order sensitivity from token-level signals.
 - Designing reliable long-term memory and open-ended co-evolution for LM-based agents.
 - Turning research prototypes into usable systems for evaluation, visualization, and applied AI.
-
-## Recent Highlights
-
-- AAAI 2026 oral: Unified Minimax Optimization Framework for Propensity Score Estimation in Debiased Recommendation.
-- KDD 2025 oral: [Addressing Correlated Latent Exogenous Variables in Debiased Recommender Systems](https://www.arxiv.org/abs/2506.07517).
-- Reviewer service: NeurIPS 2026, ICML 2026, ICLR 2026, AAAI 2026, and COLM 2025 workshops.
-- Applied AI work across agentic systems, maritime data tooling, and research-facing visualization.
 
 ## GitHub Analytics
 
