@@ -30,16 +30,16 @@
 ## GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Jinnkunn&show_icons=true&hide_border=true&rank_icon=github&bg_color=ffffff&title_color=111111&text_color=333333&icon_color=0ea5e9" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Jinnkunn&show_icons=true&hide_border=true&rank_icon=github&bg_color=ffffff&title_color=111111&text_color=333333&icon_color=0ea5e9" />
   <img height="165" src="https://streak-stats.demolab.com?user=Jinnkunn&hide_border=true&background=FFFFFF&ring=0EA5E9&fire=0EA5E9&currStreakLabel=111111&sideLabels=333333&currStreakNum=111111&sideNums=111111&dates=666666" />
 </p>
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Jinnkunn&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=111111&text_color=333333" />
+  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jinnkunn&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=111111&text_color=333333" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jinnkunn&bg_color=ffffff&color=0f172a&line=0ea5e9&point=0284c7&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jinnkunn&bg_color=ffffff&color=0f172a&line=0ea5e9&point=0284c7&area=true&hide_border=true" />
 </p>
 
 ## Recent Updates
